@@ -1,0 +1,15 @@
+python-dotenv
+ipykernel
+langgraph
+langchain
+langchain-core
+langchain-openai
+langchain-community
+langsmith
+langgraph-cli[inmem]
+langchain-tavily
+langgraph-checkpoint-sqlite
+fastapi
+uvicorn
+streamlit
+requests

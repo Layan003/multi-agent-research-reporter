@@ -1,0 +1,123 @@
+
+# ==========================================
+# 1. Virtual Environments (Conda / Python)
+# ==========================================
+venv/
+.venv/
+env/
+.envrc
+conda-meta/
+
+
+# ==========================================
+# 2. Environment Variables & Secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Credentials and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+secrets.json
+secrets.yaml
+secrets.yml
+
+
+# ==========================================
+# 3. Python Cache & Compiled Files
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pytype/
+.hypothesis/
+
+
+# ==========================================
+# 4. Build & Packaging Files
+# ==========================================
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+
+# ==========================================
+# 5. Jupyter Notebook Checkpoints
+# ==========================================
+.ipynb_checkpoints/
+
+
+# ==========================================
+# 6. LangChain & LangGraph Local Data
+# ==========================================
+# Local checkpoint and development databases
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Local vector databases
+chroma/
+.chroma/
+chroma_db/
+.faiss/
+faiss_index/
+
+# Local LangGraph API runtime data
+.langgraph_api/
+
+
+# ==========================================
+# 7. Logs & Temporary Files
+# ==========================================
+*.log
+logs/
+*.tmp
+*.temp
+.cache/
+
+
+# ==========================================
+# 8. IDE & Editor Files
+# ==========================================
+.vscode/settings.json
+.vscode/launch.json
+.idea/
+*.code-workspace
+
+
+# ==========================================
+# 9. Operating System Files
+# ==========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+
+# ==========================================
+# 10. Local Test & Coverage Reports
+# ==========================================
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.tox/
+.nox/
